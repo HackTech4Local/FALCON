@@ -68,24 +68,19 @@ CREATE TABLE wishes (
 -- ==============================  
 -- 📥 DATA INSERTION (COMPLETE)  
 -- ==============================  
--- DEFAULT PASSWORD: "IQBOLSHOH" (HASHED FOR SECURITY)  
+
 -- ==============================  
 
 INSERT INTO accounts (id, name, number, email, username, password, role, status, registration_date) VALUES
-(1, 'Iqbolshoh', '+998997799333', 'Iqbolshoh@gmail.com', 'Iqbolshoh', '52be5ff91284c65bac56f280df55f797a5c505f7ef66317ff358e34791507027', 'admin', 'active', '2024-05-14 11:17:25'),
-(2, 'seller', '+998997733999', 'seller@gmail.com', 'seller', '52be5ff91284c65bac56f280df55f797a5c505f7ef66317ff358e34791507027', 'seller', 'active', '2024-05-14 11:17:25'),
-(3, 'user', '+998993399777', 'user@gmail.com', 'user', '52be5ff91284c65bac56f280df55f797a5c505f7ef66317ff358e34791507027', 'user', 'active', '2024-05-14 11:17:25'),
-(4, 'userAKA', '+998993399177', 'userAKA@gmail.com', 'userAKA', '52be5ff91284c65bac56f280df55f797a5c505f7ef66317ff358e34791507027', 'user', 'active', '2024-05-14 11:17:25');
+(1, 'admin', '+237697799333', 'admin@gmail.com', 'admin', 'Hello World', 'admin', 'active', '2024-05-14 11:17:25'),
+(2, 'seller', '+237997796333', 'seller@gmail.com', 'seller', 'Hello World', 'seller', 'active', '2024-05-14 11:17:25'),
+(3, 'user', '+237697799333', 'user@gmail.com', 'user', 'Hello World', 'user', 'active', '2024-05-14 11:17:25'),
+(4, 'userAKA', '+237997339333', 'userAKA@gmail.com', 'userAKA', 'Hello World', 'user', 'active', '2024-05-14 11:17:25');
 
 INSERT INTO categories (id, category_name) VALUES
-(1, 'Phone'),
-(2, 'Tablet'),
-(3, 'Computer'),
-(4, 'Television');
-
-INSERT INTO products (name, category_id, seller_id, price_old, price_current, description, rating, quantity) VALUES
-('Tecno Spark 20', 1, 2, 350, 249, ' Display: 6.78 (2460x1080), Full HD, IPS; Screen refresh rate: 120 Hz; Screen features: touch screen, scratch-resistant glass, color screen. Number of main (rear) cameras: 3; Main camera resolution: 108 MP; Front camera resolution: 32 MP; Max. video resolution: 2K; Video recording (main camera): 1920x1080; Headphone output: mini-jack 3.5 mm. Processor: MediaTek Helio G99; Characteristics - frequency: 2200 MHz; number of cores: 8; 2x2.2 GHz Cortex-A76, 6x2.0 GHz Cortex-A55; video processor: Mali-G57 MC2; Built-in memory: 256 GB; RAM: 8 GB; Memory card slot: available. Battery capacity: 5000 mAh; Charging connector type: USB-C; Charging functions: fast charging. Number of SIM cards: Dual nanoSIM; Communication standard: 2G, 3G, 4G LTE, 2G/3G/4G (LTE), 4G; Wireless interfaces: Bluetooth, NFC, Wi-Fi, GPS. Features: accelerometer, gyroscope, light sensor, proximity sensor, compass, face recognition sensor, fingerprint scanner, pedometer. Authentication: face unlock, fingerprint scanner. Body type: classic; Body material: plastic; Protection level: IP53, IPX5; Smartphone weight: 206 g; Dimensions (WxDxH): 76.61x168.61x8.4 mm. OS version: Android 13 at the beginning of sales. Factory equipment: documentation, charger, protective film (sticky to the screen)', 5.0, 25)
-;
-
-INSERT INTO product_images (product_id, image_url) VALUES
-(1, '458258f7c743f74c3e7bd080d895f1a3.jpg');
+(1, 'WAX'),
+(2, 'BATIK'),
+(3, 'KENTE'),
+(4, 'FASSO DAN FANI'),
+(5, 'BOGOLAN'),
+(6, 'KITA');
