@@ -130,16 +130,16 @@ $product = $query->getProduct($product_id);
                     $image = $query->select('product_images', 'image_url', "where product_id = '$product_id'")[0]['image_url'];
                 ?>
                     <div class="col-lg-3 col-md-4 col-sm-6">
-                        <div class="product__discount__item">
-                            <div class="product__discount__item__pic set-bg"
+                        <div class="product__discount__item w3-card p-1">
+                            <div class="product__discount__item__pic set-bg w3-hover-shadow"
                                 data-setbg="./src/images/products/<?php echo $image ?>">
                                 <ul class="product__item__pic__hover">
                                     <li><a onclick="addToWishlist(<?php echo $product_id; ?>)"><i
-                                                class="fa fa-heart"></i></a></li>
+                                                class="fa fa-heart w3-text-red"></i></a></li>
                                     <li><a onclick="openProductDetails(<?php echo $product_id; ?>)"><i
-                                                class="fa fa-retweet"></i></a></li>
+                                                class="fa fa-retweet w3-text-blue"></i></a></li>
                                     <li><a onclick="addToCart(<?php echo $product_id; ?>, 1)"><i
-                                                class="fa fa-shopping-cart"></i></a></li>
+                                                class="fa fa-shopping-cart w3-text-purple"></i></a></li>
                                 </ul>
                             </div>
                             <div class="product__discount__item__text">
