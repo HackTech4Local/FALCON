@@ -262,8 +262,8 @@ $price_current_Sum = 0;
 
                             <td>
                                 <div class="price">
-                                    <del>$<?= number_format($price_old, 2); ?></del>
-                                    <span>$<?= number_format($price_current, 2); ?></span>
+                                    <del><?= number_format($price_old, 2); ?>FCFA</del>
+                                    <span><?= number_format($price_current, 2); ?>FCFA</span>
                                 </div>
                             </td>
 
@@ -271,8 +271,8 @@ $price_current_Sum = 0;
 
                             <td>
                                 <div class="price">
-                                    <del>$<?= number_format($price_old * $item['number_of_products'], 2); ?></del>
-                                    <span>$<?= number_format($price_current * $item['number_of_products'], 2); ?></span>
+                                    <del><?= number_format($price_old * $item['number_of_products'], 2); ?>FCFA</del>
+                                    <span><?= number_format($price_current * $item['number_of_products'], 2); ?>FCFA</span>
                                 </div>
                             </td>
                         </tr>
@@ -284,8 +284,8 @@ $price_current_Sum = 0;
         </div>
 
         <div class="total">
-            <p>Total (Old Price): <span><del>$<?= number_format($price_old_Sum, 2); ?></del></span></p>
-            <p>Total (Current Price): <span style="color: #7fad39">$<?= number_format($price_current_Sum, 2); ?></span>
+            <p>Total (Old Price): <span><del><?= number_format($price_old_Sum, 2); ?>FCFA</del></span></p>
+            <p>Total (Current Price): <span style="color: #7fad39"><?= number_format($price_current_Sum, 2); ?>FCFA</span>
             </p>
         </div>
     </div>
