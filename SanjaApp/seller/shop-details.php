@@ -59,8 +59,8 @@ $product = $query->getProduct($product_id);
                     <div class="product__details__text">
                         <h3><?php echo $product['name']; ?></h3>
                         <div class="product-price">
-                            <div class="product__item__price">$<?php echo $product['price_current'] ?>
-                                <span>$<?php echo $product['price_old'] ?></span>
+                            <div class="product__item__price"><?php echo $product['price_current'] ?> FCFA
+                                <span><?php echo $product['price_old'] ?> FCFA</span>
                             </div>
                         </div>
 
@@ -72,7 +72,7 @@ $product = $query->getProduct($product_id);
                         <a href="/" class="primary-btn">Back to Products</a>
                         <ul>
                             <li><b>Category</b>
-                                <span><? echo $query->select('categories', 'category_name', 'WHERE id=' . $product['category_id'])[0]['category_name'] ?></span>
+                                <span><? echo $query->select('categories', 'category_name', 'WHERE id=' . $product['category_id'][0]['category_name']);?></span>
                             </li>
                             <li><b>Rating</b> <span><?php echo $product['rating']; ?></span></li>
                             <li><b>Quantity</b> <span><?php echo $product['quantity']; ?></span></li>
