@@ -26,6 +26,7 @@ $product = $query->getProduct($product_id);
     <link rel="stylesheet" href="./src/css/jquery-ui.min.css" type="text/css">
     <link rel="stylesheet" href="./src/css/owl.carousel.min.css" type="text/css">
     <link rel="stylesheet" href="./src/css/slicknav.min.css" type="text/css">
+    <link rel="stylesheet" href="./src/w3/w3.css">
     <link rel="stylesheet" href="./src/css/style.css" type="text/css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
@@ -34,26 +35,31 @@ $product = $query->getProduct($product_id);
 
 <body>
 
-    <?php include './includes/header.php'; ?>
+    <div class="w3-card">
+     <?php include './includes/header.php'; ?>
+   </div>
 
     <section class="product-details spad">
         <div class="container">
             <div class="row">
-                <div class="col-lg-6 col-md-6">
-                    <div class="product__details__pic">
-                        <div class="product__details__pic__item">
-                            <?php
-                            $arr = $query->getProductImageID($product_id);
-                            echo '<img " class="product__details__pic__item--large" src="' . "./src/images/products/" . $query->getProductImage($arr[0]) . '" alt="">';
-                            ?>
+                <div class="col-lg-6 col-md-6 ">
+
+                    <div class="product__details__pic ">
+                        <div class="w3-card-4 p-1 mb-3">
+                            <div class="product__details__pic__item w3-hover-shadow mb-0">
+                                <?php
+                                $arr = $query->getProductImageID($product_id);
+                                echo '<img " class="product__details__pic__item--large" src="' . "./src/images/products/" . $query->getProductImage($arr[0]) . '" alt="">';
+                                ?>
+                            </div>
                         </div>
                         <div class="product__details__pic__slider owl-carousel">
                             <?php
                             foreach ($arr as $id) {
                                 if (count($arr)) {
-                                    echo '<img data-imgbigurl="' . "./src/images/products/" . $query->getProductImage($id) . '" src="' . "./src/images/products/" . $query->getProductImage($id) . '" alt="">';
+                                    echo '<img class="w3-card p-1 h-5" data-imgbigurl="' . "./src/images/products/" . $query->getProductImage($id) . '" src="' . "./src/images/products/" . $query->getProductImage($id) . '" alt="">';
                                 } elseif ($id + 1 <= end($arr)) {
-                                    echo '<img data-imgbigurl="' . "./src/images/products/" . $query->getProductImage($id + 1) . '" src="' . "./src/images/products/" . $query->getProductImage($id) . '" alt="">';
+                                    echo '<img class="w3-card p-1 h-5" data-imgbigurl="' . "./src/images/products/" . $query->getProductImage($id + 1) . '" src="' . "./src/images/products/" . $query->getProductImage($id) . '" alt="">';
                                 }
                             }
                             ?>

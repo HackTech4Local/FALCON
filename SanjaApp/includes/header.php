@@ -15,7 +15,7 @@ function countTable($table)
 }
 ?>
 
-<div class="humberger__menu__overlay"></div>
+<div class="humberger__menu__overlay "></div>
 <div class="humberger__menu__wrapper">
     <div class="humberger__menu__logo">
         <a href="./"><img src="./src/images/logo.png" alt="" ></a>
@@ -137,7 +137,7 @@ function countTable($table)
                         <li><a href="./shoping-cart.php"><i class="fa fa-shopping-bag"></i>
                                 <span><?= countTable('cart'); ?></span></a></li>
                     </ul>
-                    <div class="header__cart__price">Total: <span>FCFA<?= number_format($total_price, 2); ?></span>
+                    <div class="header__cart__price">Total: <span> FCFA<?= number_format($total_price, 2); ?></span>
                     </div>
                 </div>
             </div>
@@ -156,7 +156,7 @@ function countTable($table)
     }
 
     ul li a.active {
-        color: #7fad39 !important;
+        color: #c69608 !important;
         font-weight: bold !important;
     }
 </style>
@@ -165,7 +165,7 @@ function countTable($table)
     <div class="container">
         <div class="row">
             <div class="col-lg-3">
-                <div class="hero__categories">
+                <div class="hero__categories py-1">
                     <div class="hero__categories__all">
                         <i class="fa fa-bars"></i>
                         <span>Category</span>
@@ -175,7 +175,7 @@ function countTable($table)
                         $categories = $query->select('categories', '*');
                         foreach ($categories as $category): ?>
                             <li>
-                                <a
+                                <a class="w3-hover-text-orange"
                                     href="category.php?category=<?= $category['id']; ?>"><?= $category['category_name'] ?></a>
                             </li>
                         <?php endforeach; ?>
@@ -183,7 +183,7 @@ function countTable($table)
                 </div>
             </div>
             <div class="col-lg-9">
-                <div class="hero__search">
+                <div class="hero__search py-1">
                     <div class="hero__search__form">
                         <form action="#">
                             <div class="hero__search__categories">
@@ -194,11 +194,11 @@ function countTable($table)
                         </form>
                     </div>
                     <div class="hero__search__phone">
-                        <div class="hero__search__phone__icon">
-                            <i class="fa fa-phone"></i>
+                        <div class="hero__search__phone__icon w3-card w3-hover-text-orange" style="cursor: pointer;">
+                            <i class="fa fa-phone m-0"></i>
                         </div>
                         <div class="hero__search__phone__text">
-                            <h5>(+237) 683 642 316</h5>
+                            <h5>(+237) 676 304 705</h5>
                             <span>support 24/7</span>
                         </div>
                     </div>
