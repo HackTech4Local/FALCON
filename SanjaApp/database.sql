@@ -68,14 +68,14 @@ CREATE TABLE wishes (
 -- ==============================  
 -- 📥 DATA INSERTION (COMPLETE)  
 -- ==============================  
--- DEFAULT PASSWORD: "IQBOLSHOH" (HASHED FOR SECURITY)  
+
 -- ==============================  
 
 INSERT INTO accounts (id, name, number, email, username, password, role, status, registration_date) VALUES
-(1, 'Iqbolshoh', '+998997799333', 'Iqbolshoh@gmail.com', 'Iqbolshoh', '52be5ff91284c65bac56f280df55f797a5c505f7ef66317ff358e34791507027', 'admin', 'active', '2024-05-14 11:17:25'),
-(2, 'seller', '+998997733999', 'seller@gmail.com', 'seller', '52be5ff91284c65bac56f280df55f797a5c505f7ef66317ff358e34791507027', 'seller', 'active', '2024-05-14 11:17:25'),
-(3, 'user', '+998993399777', 'user@gmail.com', 'user', '52be5ff91284c65bac56f280df55f797a5c505f7ef66317ff358e34791507027', 'user', 'active', '2024-05-14 11:17:25'),
-(4, 'userAKA', '+998993399177', 'userAKA@gmail.com', 'userAKA', '52be5ff91284c65bac56f280df55f797a5c505f7ef66317ff358e34791507027', 'user', 'active', '2024-05-14 11:17:25');
+(1, 'admin', '+237697799333', 'admin@gmail.com', 'admin', 'Hello World', 'admin', 'active', '2024-05-14 11:17:25'),
+(2, 'seller', '+237997796333', 'seller@gmail.com', 'seller', 'Hello World', 'seller', 'active', '2024-05-14 11:17:25'),
+(3, 'user', '+237697799333', 'user@gmail.com', 'user', 'Hello World', 'user', 'active', '2024-05-14 11:17:25'),
+(4, 'userAKA', '+237997339333', 'userAKA@gmail.com', 'userAKA', 'Hello World', 'user', 'active', '2024-05-14 11:17:25');
 
 INSERT INTO categories (id, category_name) VALUES
 (1, 'Phone'),

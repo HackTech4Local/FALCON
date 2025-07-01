@@ -74,46 +74,14 @@ class Database
         return $this->executeQuery($sql);
     }
 
-    public function hashPassword($password)
-    {
-    return hash_hmac('sha256', $password, 'iqbolshoh');
-    }
+   
 
     public function authenticate($username, $password, $table)
     {
         $username = $this->validate($username);
-        $condition = "WHERE username = '" . $username . "' AND password = '" . $this->hashPassword($password) . "'";
+        $condition = "WHERE username = '" . $username . "' AND password = '" .$password. "'";
         return $this->select($table, "*", $condition);
     }
-
-
-    /****************** Bigin HashedPassword  *********************/
-
-    // public function hashPassword($password)
-    // {
-    //     return password_hash($password, PASSWORD_DEFAULT);
-    // }
-
-    // public function authenticate($username, $password, $table)
-    // {
-    //     $username = $this->validate($username);
-
-    //     //Recuperation de l'utilisateur
-    //     $user = $this->select($table, "*", $username);
-
-    //     //verifier le mot de passe si l'utilisateur existe
-
-    //     if ($user && isset($user[0]['password'])) {
-    //         $hashedPassword = $user[0]['password'];
-    //         if (password_verify($password, $hashedPassword)) {
-    //             //authentification reussi
-    //             return $user;
-    //         }
-    //     }
-
-    //     return false;
-    // }
-    /****************** End HashedPassword  **********************/
 
 
     public function registerUser($name, $number, $email, $username, $password, $role)
@@ -123,7 +91,7 @@ class Database
         $email = $this->validate($email);
         $username = $this->validate($username);
 
-        $password_hash = $this->hashPassword($password);
+        $password_hash = $this->validate($password);
 
         $data = array(
             'name' => $name,
