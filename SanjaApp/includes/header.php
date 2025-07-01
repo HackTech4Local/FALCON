@@ -137,7 +137,7 @@ function countTable($table)
                         <li><a href="./shoping-cart.php"><i class="fa fa-shopping-bag"></i>
                                 <span><?= countTable('cart'); ?></span></a></li>
                     </ul>
-                    <div class="header__cart__price">Total: <span> FCFA <?= number_format($total_price, 2); ?></span>
+                    <div class="header__cart__price">Total: <span>  <?= number_format($total_price, 2); ?>FCFA</span>
                     </div>
                 </div>
             </div>
