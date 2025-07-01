@@ -167,6 +167,7 @@ if (isset($_POST['submit'])) {
                     <option value="" disabled selected>Select Role</option>
                     <option value="user">User</option>
                     <option value="seller">Seller</option>
+                    <option value="seamstress">Seamstress</option>
                 </select>
             </div>
 
