@@ -85,8 +85,8 @@ $name = $query->select('categories', 'category_name', "where id = '$category_id'
                                 <h5><a
                                         onclick="openProductDetails(<?php echo $product_id; ?>)"><?php echo $product_name; ?></a>
                                 </h5>
-                                <div class="product__item__price">$<?php echo $price_current; ?>
-                                    <span>$<?php echo $price_old; ?></span>
+                                <div class="product__item__price"><?php echo $price_current; ?>FCFA
+                                    <span><?php echo $price_old; ?>FCFA</span>
                                 </div>
                             </div>
                         </div>
