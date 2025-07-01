@@ -21,6 +21,7 @@ $cartItemsHeart = $query->getWishes($_SESSION['id']);
     <link rel="stylesheet" href="./src/css/jquery-ui.min.css" type="text/css">
     <link rel="stylesheet" href="./src/css/owl.carousel.min.css" type="text/css">
     <link rel="stylesheet" href="./src/css/slicknav.min.css" type="text/css">
+     <link rel="stylesheet" href="./src/w3/w3.css">
     <link rel="stylesheet" href="./src/css/style.css" type="text/css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
@@ -56,7 +57,9 @@ $cartItemsHeart = $query->getWishes($_SESSION['id']);
 
 <body>
 
-    <?php include './includes/header.php'; ?>
+    <div class="w3-card">
+     <?php include './includes/header.php'; ?>
+   </div>
 
 
     <section class="shoping-cart spad">
@@ -80,9 +83,9 @@ $cartItemsHeart = $query->getWishes($_SESSION['id']);
                                         <tr>
                                             <td class="shoping__cart__item">
                                                 <div class="product-image">
-                                                    <img src="./src/images/products/<?php echo $query->getProductImages($item['product_id'])[0] ?>"
+                                                    <img class="w3-card p-1"  src="./src/images/products/<?php echo $query->getProductImages($item['product_id'])[0] ?>"
                                                         style="width: 55px;" alt="">
-                                                    <h5><?php echo $item['name']; ?></h5>
+                                                    <h5 style=" font-weight:bold;"><?php echo $item['name']; ?></h5>
                                                 </div>
                                             </td>
 

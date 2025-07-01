@@ -32,13 +32,16 @@ $name = $query->select('categories', 'category_name', "where id = '$category_id'
     <link rel="stylesheet" href="./src/css/jquery-ui.min.css" type="text/css">
     <link rel="stylesheet" href="./src/css/owl.carousel.min.css" type="text/css">
     <link rel="stylesheet" href="./src/css/slicknav.min.css" type="text/css">
+    <link rel="stylesheet" href="./src/w3/w3.css">
     <link rel="stylesheet" href="./src/css/style.css" type="text/css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
 </head>
 
 <body>
 
-    <?php include './includes/header.php'; ?>
+    <div class="w3-card">
+        <?php include './includes/header.php'; ?>
+    </div>
 
     <!-- Product Section Begin -->
     <section class="product spad">
@@ -65,16 +68,16 @@ $name = $query->select('categories', 'category_name', "where id = '$category_id'
                     $image = $query->select('product_images', 'image_url', "where product_id = '$product_id'")[0]['image_url'];
                 ?>
                     <div class="col-lg-3 col-md-4 col-sm-6">
-                        <div class="product__discount__item">
+                        <div class="product__discount__item w3-card p-1 w3-animate-opacity">
                             <div class="product__discount__item__pic set-bg"
                                 data-setbg="./src/images/products/<?php echo $image ?>">
                                 <ul class="product__item__pic__hover">
                                     <li><a onclick="addToWishlist(<?php echo $product_id; ?>)"><i
-                                                class="fa fa-heart"></i></a></li>
+                                                class="fa fa-heart w3-text-red"></i></a></li>
                                     <li><a onclick="openProductDetails(<?php echo $product_id; ?>)"><i
-                                                class="fa fa-retweet"></i></a></li>
+                                                class="fa fa-retweet w3-text-blue"></i></a></li>
                                     <li><a onclick="addToCart(<?php echo $product_id; ?>)"><i
-                                                class="fa fa-shopping-cart"></i></a></li>
+                                                class="fa fa-shopping-cart w3-text-purple"></i></a></li>
                                 </ul>
                             </div>
                             <div class="product__discount__item__text">

@@ -17,14 +17,14 @@
                 <div class="footer__widget">
                     <h6>Useful Links</h6>
                     <ul>
-                        <li><a href="#">About Us</a></li>
-                        <li><a href="#">About Our Shop</a></li>
-                        <li><a href="#">Our Services</a></li>
+                        <li><a href="#" class="w3-hover-text-orange">About Us</a></li>
+                        <li><a href="#" class="w3-hover-text-orange">About Our Shop</a></li>
+                        <li><a href="#" class="w3-hover-text-orange">Our Services</a></li>
                     </ul>
                     <ul>
-                        <li><a href="#">Who We Are</a></li>
-                        <li><a href="#">Projects</a></li>
-                        <li><a href="#">Contact</a></li>
+                        <li><a href="#" class="w3-hover-text-orange">Who We Are</a></li>
+                        <li><a href="#" class="w3-hover-text-orange">Projects</a></li>
+                        <li><a href="#" class="w3-hover-text-orange">Contact</a></li>
                     </ul>
                 </div>
             </div>
@@ -38,11 +38,11 @@
                     </form>
                     <link rel="stylesheet"
                         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-                    <div class="footer__widget__social">
-                        <a href="#"><i class="fab fa-facebook"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    <div class="footer__widget__social ">
+                        <a href="#"><i class="fab fa-facebook w3-text-blue "></i></a>
+                        <a href="#"><i class="fab fa-instagram w3-text-pink"></i></a>
+                        <a href="#"><i class="fab fa-twitter w3-text-blue"></i></a>
+                        <a href="#"><i class="fab fa-pinterest w3-text-red"></i></a>
                     </div>
                 </div>
             </div>

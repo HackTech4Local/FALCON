@@ -19,6 +19,7 @@
     <link rel="stylesheet" href="./src/css/jquery-ui.min.css" type="text/css">
     <link rel="stylesheet" href="./src/css/owl.carousel.min.css" type="text/css">
     <link rel="stylesheet" href="./src/css/slicknav.min.css" type="text/css">
+    <link rel="stylesheet" href="./src/w3/w3.css">
     <link rel="stylesheet" href="./src/css/style.css" type="text/css">
     <link rel="stylesheet" href="../includes/sweetalert2.min.css">
     <link rel="icon" type="image/png" href="./favicon-96x96.png" sizes="96x96" />
@@ -30,7 +31,9 @@
 
 <body>
 
-    <?php include './includes/header.php'; ?>
+    <div class="w3-card">
+        <?php include './includes/header.php'; ?>
+    </div>
 
     <section class="product spad">
         <div class="container">
@@ -43,7 +46,7 @@
                                 <?php
                                 $categories = $query->select('categories', '*');
                                 foreach ($categories as $category): ?>
-                                    <li><a
+                                    <li><a class="w3-hover-text-orange"
                                             href="category.php?category=<?php echo $category['id'] ?>"><?php echo $category['category_name']; ?></a>
                                     </li>
                                 <?php endforeach; ?>
@@ -96,25 +99,24 @@
 
                                     foreach ($products as $product):
                                         $product_name = $product['name'];
-                                        $category_name = $category['category_name'];
-                                        ;
+                                        $category_name = $category['category_name'];;
                                         $price_current = $product['price_current'];
                                         $price_old = $product['price_old'];
                                         $product_id = $product['id'];
                                         $image = $query->select('product_images', 'image_url', "where product_id = '$product_id'")[0]['image_url'];
-                                        ?>
+                                    ?>
 
                                         <div class="col-lg-4">
-                                            <div class="product__discount__item">
-                                                <div class="product__discount__item__pic set-bg"
+                                            <div class="product__discount__item my-2 p-1 rounded-2 w3-card">
+                                                <div class="product__discount__item__pic set-bg w3-animate-opacity w3-hover-shadow"
                                                     data-setbg="./src/images/products/<?php echo $image ?>">
-                                                    <ul class="product__item__pic__hover">
+                                                    <ul class="product__item__pic__hover w3-animate-opacity">
                                                         <li><a onclick="addToWishlist(<?php echo $product_id; ?>)"><i
-                                                                    class="fa fa-heart"></i></a></li>
+                                                                    class="fa fa-heart w3-text-red"></i></a></li>
                                                         <li><a onclick="openProductDetails(<?php echo $product_id; ?>)"><i
-                                                                    class="fa fa-retweet"></i></a></li>
-                                                        <li><a onclick="addToCart(<?php echo $product_id; ?>)"><i
-                                                                    class="fa fa-shopping-cart"></i></a></li>
+                                                                    class="fa fa-retweet w3-text-blue"></i></a></li>
+                                                        <li><a onclick="addToCart(<?php echo $product_id; ?>)">
+                                                                <i class="fa fa-shopping-cart w3-text-purple"></i></a></li>
                                                     </ul>
                                                 </div>
                                                 <div class="product__discount__item__text">
@@ -168,19 +170,19 @@
                             $price_old = $product['price_old'];
                             $product_id = $product['id'];
                             $image = $query->select('product_images', 'image_url', "where product_id = '$product_id'")[0]['image_url'];
-                            ?>
+                        ?>
 
                             <div class="col-lg-4">
-                                <div class="product__discount__item">
-                                    <div class="product__discount__item__pic set-bg"
+                                <div class="product__discount__item my-2 p-1 rounded-2 w3-card">
+                                    <div class="product__discount__item__pic set-bg w3-animate-opacity w3-hover-shadow"
                                         data-setbg="./src/images/products/<?php echo $image ?>">
-                                        <ul class="product__item__pic__hover">
+                                        <ul class="product__item__pic__hover w3-animate-opacity">
                                             <li><a onclick="addToWishlist(<?php echo $product_id; ?>)"><i
-                                                        class="fa fa-heart"></i></a></li>
+                                                        class="fa fa-heart w3-text-red"></i></a></li>
                                             <li><a onclick="openProductDetails(<?php echo $product_id; ?>)"><i
-                                                        class="fa fa-retweet"></i></a></li>
+                                                        class="fa fa-retweet w3-text-blue"></i></a></li>
                                             <li><a onclick="addToCart(<?php echo $product_id; ?>)"><i
-                                                        class="fa fa-shopping-cart"></i></a></li>
+                                                        class="fa fa-shopping-cart w3-text-purple"></i></a></li>
                                         </ul>
                                     </div>
                                     <div class="product__discount__item__text">
@@ -222,7 +224,7 @@
             xhr.open('GET', url, true);
             xhr.send();
 
-            xhr.onreadystatechange = function () {
+            xhr.onreadystatechange = function() {
                 if (xhr.readyState == 4 && xhr.status == 200) {
                     Swal.fire({
                         icon: 'success',
@@ -242,12 +244,13 @@
             xhr.open('GET', url, true);
             xhr.send();
 
-            xhr.onreadystatechange = function () {
+            xhr.onreadystatechange = function() {
                 if (xhr.readyState == 4 && xhr.status == 200) {
                     Swal.fire({
                         icon: 'success',
                         title: 'Product added to wishlist!',
                         showConfirmButton: false,
+                        buttonColor: '#3085d6',
                         timer: 1500
                     }).then(() => {
                         window.location.reload();
