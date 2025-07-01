@@ -90,8 +90,8 @@ $cartItemsHeart = $query->getWishes($_SESSION['id']);
                                             </td>
 
                                             <td class="shoping__cart__price">
-                                                <del>$<?php echo number_format($item['price_old'], 2); ?></del>
-                                                $<?php echo number_format($item['price_current'], 2); ?>
+                                                <del><?php echo number_format($item['price_old'], 2); ?>FCFA</del>
+                                                <?php echo number_format($item['price_current'], 2); ?>FCFA
                                             </td>
 
                                             <td class="shoping__cart__item__clo">
