@@ -106,7 +106,7 @@ function countTable($table)
         <div class="row">
             <div class="col-lg-3">
                 <div class="header__logo">
-                    <a href="./"><img src="./src/images/logo.png" alt=""></a>
+                    <a href="./"><img src="./src/images/logo.png" alt="" style="height: 62px;"></a>
                 </div>
             </div>
             <div class="col-lg-6">
