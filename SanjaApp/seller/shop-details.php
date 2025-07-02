@@ -71,8 +71,8 @@ $product = $query->getProduct($product_id);
 
                         <a href="/" class="primary-btn">Back to Products</a>
                         <ul>
-                            <li><b>Category</b>
-                                <span><? echo $query->select('categories', 'category_name', 'WHERE id=' . $product['category_id'])[0]['category_name'] ?></span>
+                        <li><b>Category</b>
+                                <span><?php echo $query->select('categories', 'category_name', 'WHERE id=' . $product['category_id'])[0]['category_name'] ?></span>
                             </li>
                             <li><b>Rating</b> <span><?php echo $product['rating']; ?></span></li>
                             <li><b>Quantity</b> <span><?php echo $product['quantity']; ?></span></li>
