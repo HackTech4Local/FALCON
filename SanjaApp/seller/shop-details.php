@@ -59,8 +59,8 @@ $product = $query->getProduct($product_id);
                     <div class="product__details__text">
                         <h3><?php echo $product['name']; ?></h3>
                         <div class="product-price">
-                            <div class="product__item__price">$<?php echo $product['price_current'] ?>
-                                <span>$<?php echo $product['price_old'] ?></span>
+                            <div class="product__item__price"><?php echo $product['price_current'] ?> FCFA
+                                <span><?php echo $product['price_old'] ?> FCFA</span>
                             </div>
                         </div>
 

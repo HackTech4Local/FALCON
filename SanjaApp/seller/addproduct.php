@@ -16,12 +16,12 @@
 <body class="hold-transition sidebar-mini">
   <div class="wrapper">
 
-    <?php include 'includes/navbar.php'; ?>
+   <?php include 'includes/navbar.php'; ?>
 
-    <?php
-    include 'includes/aside.php';
-    active('product', 'addproduct');
-    ?>
+        <?php
+        include 'includes/aside.php';
+        active('product', 'products');
+        ?>
 
     <div class="content-wrapper">
 
@@ -98,6 +98,7 @@
     <?php include 'includes/footer.php'; ?>
   </div>
 
+<<<<<<< HEAD
   
 
   <script src="../src/js/jquery.min.js"></script>
@@ -105,6 +106,10 @@
    
     
    
+=======
+  <script src="../src/js/jquery.min.js"></script>
+    <script src="../src/js/adminlte.js"></script>
+>>>>>>> 5956ae28e76992245701d3acc04305abb4d0758c
   <script>
     function checkFilesCount() {
       let files = document.getElementById('image').files;

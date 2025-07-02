@@ -78,7 +78,7 @@ function countTable($table)
                     <div class="header__top__left">
                         <ul>
                             <li><i class="fa fa-envelope"></i> sanja@gmail.com </li>
-                            <li>Free Shipping for all Orders over 50000FCFA</li>
+                            <li>Free Shipping for all Orders over 50000 FCFA</li>
                         </ul>
                     </div>
                 </div>
