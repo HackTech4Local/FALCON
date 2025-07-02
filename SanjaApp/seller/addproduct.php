@@ -98,8 +98,13 @@
     <?php include 'includes/footer.php'; ?>
   </div>
 
-  <script src="js/jquery.min.js"></script>
-  <script src="js/adminlte.js"></script>
+  
+
+  <script src="../src/js/jquery.min.js"></script>
+  <script src="../src/js/adminlte.js"></script>
+   
+    
+   
   <script>
     function checkFilesCount() {
       let files = document.getElementById('image').files;

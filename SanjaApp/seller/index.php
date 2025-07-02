@@ -12,6 +12,7 @@ $seller_id = $_SESSION['id'];
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="../src/w3/w3.css">
     <link rel="icon" href="../favicon.ico">
     <title>Sanja | Suplier</title>
     <?php include 'includes/css.php'; ?>
@@ -45,7 +46,7 @@ $seller_id = $_SESSION['id'];
 
                     <div class="row">
                         <div class="col-lg-3 col-6">
-                            <div class="small-box bg-info">
+                            <div class="small-box bg-secondary w3-card">
                                 <div class="inner">
                                     <h3>150</h3>
                                     <p>New Orders</p>
@@ -59,7 +60,7 @@ $seller_id = $_SESSION['id'];
                         </div>
 
                         <div class="col-lg-3 col-6">
-                            <div class="small-box bg-success">
+                            <div class="small-box bg-secondary w3-card">
                                 <div class="inner">
                                     <h3>53<sup style="font-size: 20px">%</sup></h3>
                                     <p>Bounce Rate</p>
@@ -73,7 +74,7 @@ $seller_id = $_SESSION['id'];
                         </div>
 
                         <div class="col-lg-3 col-6">
-                            <div class="small-box bg-warning">
+                            <div class="small-box bg-secondary w3-card">
                                 <div class="inner">
                                     <h3>44</h3>
                                     <p>User Registrations</p>
@@ -87,7 +88,7 @@ $seller_id = $_SESSION['id'];
                         </div>
 
                         <div class="col-lg-3 col-6">
-                            <div class="small-box bg-danger">
+                            <div class="small-box bg-secondary w3-card">
                                 <div class="inner">
                                     <h3>65</h3>
                                     <p>Unique Visitors</p>
@@ -112,14 +113,14 @@ $seller_id = $_SESSION['id'];
                         $category_name = $query->select('categories', 'category_name', 'WHERE id=' . $product['category_id'])[0]['category_name'];
                         ?>
                         <div class="col-lg-2 col-md-4 col-sm-6">
-                            <div class="product__item">
+                            <div class="product__item w3-card p-1" style="border-radius: 15px;">
                                 <div class="product__item__pic set-bg"
-                                    data-setbg="../src/images/products/<?php echo $productImages[0]['image_url']; ?>">
+                                    data-setbg="../src/images/products/<?php echo $productImages[0]['image_url']; ?>" style="border-radius: 10px; height: 160px;">
                                     <ul class="product__item__pic__hover" style="height: 20px;">
                                         <li><a href="#" onclick="delete_product(<?php echo $product['id']; ?>)"><i
-                                                    class="fa fa-trash"></i></a></li>
+                                                    class="fa fa-trash w3-text-red"></i></a></li>
                                         <li><a href="#" onclick="openProductDetails(<?php echo $product['id']; ?>)"><i
-                                                    class="fa fa-retweet"></i></a></li>
+                                                    class="fa fa-retweet w3-text-blue"></i></a></li>
                                     </ul>
                                 </div>
                                 <div class="product__discount__item__text">

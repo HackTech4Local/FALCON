@@ -1206,8 +1206,8 @@
 }
 
 .product__item__pic__hover li:hover a {
-	background: #7fad39;
-	border-color: #7fad39;
+	background: #8ef4ff !important;
+	border-color: #141d07;
 }
 
 .product__item__pic__hover li:hover a i {
